@@ -1,0 +1,22 @@
+CivicAI/
+│
+├── assets/
+│   ├── css/
+│   │   ├── style.css
+│   │   ├── responsive.css
+│   │   └── animation.css
+│   │
+│   ├── js/
+│   │   ├── main.js
+│   │   └── animation.js
+│   │
+│   └── img/
+│
+├── includes/
+│   ├── header.php
+│   ├── navbar.php
+│   └── footer.php
+│
+├── index.php
+
+AQ.Ab8RN6Il5Nu-w8I_T3wOVOCvVOqxDTVkE6e7gQSpPa_JI2WXOA
